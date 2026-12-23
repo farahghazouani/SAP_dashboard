@@ -15,8 +15,6 @@
 ---
 ## 🎬 Démo
 
-## 🎬 Démo
-
 ▶️ **[Voir la vidéo de démonstration](https://drive.google.com/drive/folders/1S4ecnH7ThppZq0sWdn0PsGvIOw4IH3kX)**
 ## 🎯 Problématique
 
