@@ -15,7 +15,9 @@
 ---
 ## 🎬 Démo
 
-▶️ **[Voir la vidéo de démonstration]([https://drive.google.com/drive/folders/17iKCTK0Ij6lecqsiVWmdwQPxxTMCrAKW](https://drive.google.com/drive/folders/1S4ecnH7ThppZq0sWdn0PsGvIOw4IH3kX))**
+## 🎬 Démo
+
+▶️ **[Voir la vidéo de démonstration](https://drive.google.com/drive/folders/1S4ecnH7ThppZq0sWdn0PsGvIOw4IH3kX)**
 ## 🎯 Problématique
 
 Un système SAP produit de nombreuses traces techniques, difficiles à interpréter telles quelles. Ce prototype les rassemble dans un tableau de bord pour répondre à trois questions :
